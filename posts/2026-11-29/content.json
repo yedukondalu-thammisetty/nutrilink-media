@@ -1,0 +1,41 @@
+{
+ "theme": "brand",
+ "title_te": "చిరుధాన్యాలు రోజూ తినొచ్చా?",
+ "title_en": "Can we eat millets every day?",
+ "answer_te": "తినొచ్చు, ఒక పూట చాలు",
+ "answer_en": "Yes, one meal a day is enough",
+ "icons": ["🌾", "🥣", "🫓"],
+ "tips": [
+  {"te": "ఉదయం రాగి జావ తాగండి", "en": "Have ragi porridge in the morning", "icon": "🥣"},
+  {"te": "రాత్రి జొన్న రొట్టె తినండి", "en": "Eat jowar roti at night", "icon": "🫓"},
+  {"te": "అన్నం బదులు కొర్రలు వండండి", "en": "Cook foxtail millet instead of rice", "icon": "🍚"}
+ ],
+ "cta_te": "ఉచిత వెల్‌నెస్ డెమో కోసం సంప్రదించండి",
+ "cta_en": "Contact us for a free wellness demo",
+ "carousel": {
+  "question_te": "[[Millets]] రోజూ తినొచ్చా?\nరాగి, జొన్న, కొర్ర…",
+  "cover_icons": ["🌾", "🥣", "🫓", "🍚"],
+  "answer_te": "తినొచ్చు… {{ఒక పూట}} చాలు!",
+  "why_te": "[[Fiber]] ఎక్కువ, కడుపు నిండుగా",
+  "why_detail_te": "Energy నెమ్మదిగా అందుతుంది, Cravings తగ్గుతాయి. ఏదైనా Health సమస్య ఉంటే Doctor ని అడగండి.",
+  "answer_icons": ["🌾", "🍽️", "😊"],
+  "steps": [
+   {"icon": "🥣", "title": "రాగి", "subtitle_te": "ఉదయం [[రాగి జావ]]",
+    "points": ["మజ్జిగ లేదా పాలతో కలపండి", "{{Sugar}} వేయకండి", "Breakfast కి మంచి Energy"],
+    "icons": ["🥣", "🌾", "🥛"]},
+   {"icon": "🫓", "title": "జొన్న", "subtitle_te": "రాత్రికి [[జొన్న రొట్టె]]",
+    "points": ["కూర లేదా పప్పుతో తినండి", "{{Light}} గా ఉంటుంది", "Wheat రోటీ బదులు వాడండి"],
+    "icons": ["🫓", "🍛", "🫘"]},
+   {"icon": "🍚", "title": "కొర్రలు", "subtitle_te": "అన్నం బదులు [[కొర్రలు]]",
+    "points": ["కూరగాయలతో Pulao చేయండి", "ఉప్మా, ఇడ్లీగా కూడా చేయొచ్చు", "{{Portion}} చూసుకోండి"],
+    "icons": ["🍚", "🥗", "🥕", "🥦"]},
+   {"icon": "💧", "title": "Slow Start", "subtitle_te": "[[మెల్లగా]] మొదలుపెట్టండి",
+    "points": ["వారానికి 2-3 సార్లతో మొదలు", "{{నీళ్ళు}} బాగా తాగండి", "నానబెట్టి వండితే మంచిది"],
+    "icons": ["💧", "🍽️", "🐢"]}
+  ],
+  "remember_te": "అన్నం పూర్తిగా మానక్కర్లేదు…\n[[Balance]] ముఖ్యం!",
+  "remember_icons": ["🍚", "🌾", "😊"],
+  "cta_question_te": "మీ ఇంట్లో ఏ {{Millet}}\nఎక్కువగా వాడతారు?",
+  "dm_keyword": "MILLETS"
+ }
+}
