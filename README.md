@@ -32,3 +32,8 @@ The logo (tools/brand/logo.svg), the names "NutriLink" / "By NutriiGlow", and th
 - Owner feedback: the voice-over and slide changes were too slow. tools/voice.py SPEED is now 0.95 (was 1.12; lower = faster),
   pauses between phrases and stage holds in tools/render.py are shorter, and the slide cross-fade is 0.3 s.
   A typical Short is now ~38 s instead of ~47 s. Fixed brand lines in tools/audio/voice_cache/ were re-recorded and speech-checked for the new speed.
+
+## Free direct publishing (from 2026-12)
+- publish/publish.py + .github/workflows/publish.yml post straight to Instagram (Graph API) and YouTube (Data API) at 07:00 / 19:00 IST,
+  using posts/<date>/publish.json (captions, title, tags) written by the daily task. Results go to posts/<date>/published.json.
+- One-time setup and the 5 GitHub secrets: publish/SETUP.md. Platforms without secrets keep using Metricool.
