@@ -159,18 +159,32 @@ def main():
     date, slot = sys.argv[1], sys.argv[2]
     ig_ok, yt_ok = have("IG_USER_ID", "IG_ACCESS_TOKEN"), have("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN")
     if slot == "check":
+        status = {"checked_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "instagram": False, "youtube": False}
+        try:
+            _check(ig_ok, yt_ok, status)
+        finally:
+            (ROOT / "publish" / "status.json").write_text(json.dumps(status, indent=1) + "\n")
+        return
+    _run(date, slot, ig_ok, yt_ok)
+
+
+def _check(ig_ok, yt_ok, status):
         if ig_ok:
             acct = ig_get(os.environ["IG_USER_ID"], fields="username")
             lim = ig_get(f"{os.environ['IG_USER_ID']}/content_publishing_limit", fields="quota_usage,config")
             print("Instagram OK:", acct.get("username"), lim)
+            status["instagram"] = True
         else:
             print("Instagram secrets not set")
         if yt_ok:
             yt_access_token()
             print("YouTube OK: refresh token works")
+            status["youtube"] = True
         else:
             print("YouTube secrets not set")
-        return
+
+
+def _run(date, slot, ig_ok, yt_ok):
     d = ROOT / "posts" / date
     pj = d / "publish.json"
     if not pj.exists():
