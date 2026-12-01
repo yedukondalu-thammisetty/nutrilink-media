@@ -1,0 +1,120 @@
+{
+ "theme": "brand",
+ "title_te": "నిద్ర లేవగానే ఏం చేయాలి?",
+ "title_en": "What to do right after waking up?",
+ "answer_te": "మొదట మీకోసం సమయం",
+ "answer_en": "First, some time for yourself",
+ "icons": [
+  "⏰",
+  "💧",
+  "🌞"
+ ],
+ "tips": [
+  {
+   "te": "ఒక గ్లాసు నీళ్ళు తాగండి",
+   "en": "Drink a glass of water",
+   "icon": "💧"
+  },
+  {
+   "te": "కాసేపు ఒళ్ళు విరుచుకోండి",
+   "en": "Stretch for a few minutes",
+   "icon": "🧘",
+   "say_te": "కాసేపు యోగా చేయండి"
+  },
+  {
+   "te": "వెంటనే ఫోన్ చూడకండి",
+   "en": "Don't check your phone first",
+   "icon": "📱"
+  }
+ ],
+ "cta_te": "ఉచిత వెల్‌నెస్ డెమో కోసం సంప్రదించండి",
+ "cta_en": "Contact us for a free wellness demo",
+ "carousel": {
+  "question_te": "నిద్ర లేవగానే మొదట\n[[ఏం చేయాలి]]?",
+  "cover_icons": [
+   "⏰",
+   "🌞",
+   "💧",
+   "🧘"
+  ],
+  "answer_te": "{{మొదటి 30 నిమిషాలు}} మీకోసం!",
+  "why_te": "Morning బాగుంటే [[రోజంతా]] Energy",
+  "why_detail_te": "లేవగానే Phone, Tension తో మొదలుపెడితే రోజంతా హడావిడి. చిన్న Routine తో మనసు, శరీరం రెండూ Fresh.",
+  "answer_icons": [
+   "🌞",
+   "⚡",
+   "😊"
+  ],
+  "steps": [
+   {
+    "icon": "💧",
+    "title": "నీళ్ళు",
+    "subtitle_te": "లేవగానే [[ఒక గ్లాసు]] నీళ్ళు",
+    "points": [
+     "గోరువెచ్చని నీళ్ళు మంచిది",
+     "రాత్రంతా తగ్గిన {{నీటిని}} భర్తీ",
+     "పక్కనే Bottle పెట్టుకోండి"
+    ],
+    "icons": [
+     "💧",
+     "🥛",
+     "🛏️"
+    ]
+   },
+   {
+    "icon": "🧘",
+    "title": "Stretching",
+    "subtitle_te": "[[5 నిమిషాలు]] ఒళ్ళు విరుచుకోండి",
+    "points": [
+     "మెడ, భుజాలు, నడుము Stretch",
+     "{{దీర్ఘ శ్వాస}} తీసుకోండి",
+     "శరీరం Active అవుతుంది"
+    ],
+    "icons": [
+     "🧘",
+     "🙆",
+     "🌿"
+    ]
+   },
+   {
+    "icon": "📱",
+    "title": "Phone",
+    "subtitle_te": "వెంటనే [[Phone]] వద్దు",
+    "points": [
+     "మొదటి 30 నిమిషాలు No Phone",
+     "{{Messages}} తర్వాత చూడొచ్చు",
+     "మనసు ప్రశాంతంగా మొదలు"
+    ],
+    "icons": [
+     "📱",
+     "🔕",
+     "😌"
+    ]
+   },
+   {
+    "icon": "🌞",
+    "title": "బయటకు",
+    "subtitle_te": "[[ఉదయపు ఎండ]]లో కాసేపు",
+    "points": [
+     "బాల్కనీ లేదా Terrace లో",
+     "{{10 నిమిషాలు}} నడవండి",
+     "రాత్రి నిద్ర కూడా బాగుంటుంది"
+    ],
+    "icons": [
+     "🌞",
+     "🚶‍♀️",
+     "🌳",
+     "☀️"
+    ]
+   }
+  ],
+  "remember_te": "రోజు ఎలా మొదలుపెడితే…\n[[రోజంతా]] అలానే!",
+  "remember_icons": [
+   "🌞",
+   "⏰",
+   "😊"
+  ],
+  "cta_question_te": "మీరు లేవగానే మొదట\n{{ఏం}} చేస్తారు?",
+  "dm_keyword": "MORNING"
+ }
+}

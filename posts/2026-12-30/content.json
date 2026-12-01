@@ -1,0 +1,119 @@
+{
+ "theme": "brand",
+ "title_te": "కొత్త ఏడాది ఆరోగ్య లక్ష్యం ఎలా?",
+ "title_en": "How to set a New Year health goal?",
+ "say_answer_te": "చిన్న లక్ష్యం పెట్టుకోండి",
+ "answer_te": "ఒక చిన్న లక్ష్యం చాలు",
+ "answer_en": "One small goal is enough",
+ "icons": [
+  "🎯",
+  "📅",
+  "🎉"
+ ],
+ "tips": [
+  {
+   "te": "ఒకే ఒక అలవాటు ఎంచుకోండి",
+   "en": "Pick just one habit",
+   "icon": "🎯"
+  },
+  {
+   "te": "లక్ష్యాన్ని రాసి పెట్టుకోండి",
+   "en": "Write your goal down",
+   "icon": "✏️"
+  },
+  {
+   "te": "నెలకోసారి చూసుకోండి",
+   "en": "Review it once a month",
+   "icon": "📅"
+  }
+ ],
+ "cta_te": "ఉచిత వెల్‌నెస్ డెమో కోసం సంప్రదించండి",
+ "cta_en": "Contact us for a free wellness demo",
+ "carousel": {
+  "question_te": "[[2027]] లో Healthy గా ఉండాలని\nప్రతి ఏడాది అనుకుంటున్నారా?",
+  "cover_icons": [
+   "🎯",
+   "📅",
+   "🎉",
+   "💪"
+  ],
+  "answer_te": "{{ఒకే ఒక}} చిన్న Goal!",
+  "why_te": "పెద్ద [[Resolutions]] త్వరగా ఆగిపోతాయి",
+  "why_detail_te": "10 Goals కన్నా ఒక్కటి సరిగ్గా చేస్తే చాలు. ఏడాది చివరకు పెద్ద మార్పు కనిపిస్తుంది.",
+  "answer_icons": [
+   "🎯",
+   "✅",
+   "😊"
+  ],
+  "steps": [
+   {
+    "icon": "🎯",
+    "title": "ఒకటే",
+    "subtitle_te": "[[ఒక అలవాటు]] ఎంచుకోండి",
+    "points": [
+     "రోజూ నడక, లేదా Sugar తగ్గించడం",
+     "{{Clear}} గా, చిన్నగా",
+     "చేయగలను అనిపించాలి"
+    ],
+    "icons": [
+     "🎯",
+     "🚶‍♀️",
+     "☕"
+    ]
+   },
+   {
+    "icon": "✏️",
+    "title": "రాయండి",
+    "subtitle_te": "[[రాసి]] పెట్టుకోండి",
+    "points": [
+     "ఎప్పుడు, ఎక్కడ, ఎంతసేపు",
+     "{{Fridge}} మీద అతికించండి",
+     "Phone Wallpaper గా కూడా"
+    ],
+    "icons": [
+     "✏️",
+     "📝",
+     "📱"
+    ]
+   },
+   {
+    "icon": "📅",
+    "title": "Review",
+    "subtitle_te": "[[నెలకోసారి]] చూసుకోండి",
+    "points": [
+     "ఏం జరిగింది, ఏం మార్చాలి",
+     "{{చిన్న గెలుపు}}ని Celebrate",
+     "తర్వాత కొత్త Step"
+    ],
+    "icons": [
+     "📅",
+     "✅",
+     "🎉"
+    ]
+   },
+   {
+    "icon": "🤝",
+    "title": "Support",
+    "subtitle_te": "[[తోడు]] తీసుకోండి",
+    "points": [
+     "Family తో Share చేయండి",
+     "{{Coach}} తో Plan చేయండి",
+     "కలిసి చేస్తే Easy"
+    ],
+    "icons": [
+     "🤝",
+     "👫",
+     "💬"
+    ]
+   }
+  ],
+  "remember_te": "కొత్త ఏడాది…\n[[ఒక్క అలవాటు]]తో మొదలు!",
+  "remember_icons": [
+   "🎯",
+   "🎉",
+   "😊"
+  ],
+  "cta_question_te": "2027 లో మీ\n{{Health Goal}} ఏంటి?",
+  "dm_keyword": "GOAL"
+ }
+}

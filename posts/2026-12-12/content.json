@@ -1,0 +1,120 @@
+{
+ "theme": "brand",
+ "title_te": "షుగర్ రాకుండా ఏం చేయాలి?",
+ "title_en": "Habits that lower diabetes risk",
+ "say_title_te": "మధుమేహం రాకుండా ఏం చేయాలి?",
+ "answer_te": "నడక, సరైన భోజనం",
+ "answer_en": "Walking and balanced meals",
+ "icons": [
+  "🚶‍♀️",
+  "🍽️",
+  "🩺"
+ ],
+ "tips": [
+  {
+   "te": "భోజనం తర్వాత నడవండి",
+   "en": "Walk after your meals",
+   "icon": "🚶‍♀️"
+  },
+  {
+   "te": "తెల్ల అన్నం తగ్గించండి",
+   "en": "Cut down white rice",
+   "icon": "🍚"
+  },
+  {
+   "te": "రోజూ ఆకుకూరలు తినండి",
+   "en": "Eat greens every day",
+   "icon": "🥬"
+  }
+ ],
+ "cta_te": "ఉచిత వెల్‌నెస్ డెమో కోసం సంప్రదించండి",
+ "cta_en": "Contact us for a free wellness demo",
+ "carousel": {
+  "question_te": "Family లో [[Sugar]] ఉందా?\nమనకి రాకుండా ఏం చేయాలి?",
+  "cover_icons": [
+   "🚶‍♀️",
+   "🍽️",
+   "🥗",
+   "🩺"
+  ],
+  "answer_te": "{{రోజువారీ అలవాట్లు}} కీలకం!",
+  "why_te": "Healthy [[Lifestyle]] తో Risk తగ్గించుకోవచ్చు",
+  "why_detail_te": "Family History ఉంటే జాగ్రత్త ఇంకా ముఖ్యం. ఏడాదికోసారి Test చేయించుకుని Doctor సలహా తీసుకోండి.",
+  "answer_icons": [
+   "🚶‍♀️",
+   "🥗",
+   "😊"
+  ],
+  "steps": [
+   {
+    "icon": "🚶‍♀️",
+    "title": "నడక",
+    "subtitle_te": "భోజనం తర్వాత [[10 నిమిషాలు]]",
+    "points": [
+     "రాత్రి భోజనం తర్వాత తప్పక",
+     "{{రోజూ}} 30 నిమిషాల వ్యాయామం",
+     "ఎక్కువసేపు కూర్చోకండి"
+    ],
+    "icons": [
+     "🚶‍♀️",
+     "🌙",
+     "👟"
+    ]
+   },
+   {
+    "icon": "🍚",
+    "title": "అన్నం",
+    "subtitle_te": "[[తెల్ల అన్నం]] తగ్గించండి",
+    "points": [
+     "Millets, ముడి బియ్యం కొంచెం",
+     "{{కూరలు}} ఎక్కువ, అన్నం తక్కువ",
+     "Maida Items తక్కువ"
+    ],
+    "icons": [
+     "🍚",
+     "🌾",
+     "🥗"
+    ]
+   },
+   {
+    "icon": "🥬",
+    "title": "Fiber",
+    "subtitle_te": "ప్రతి భోజనంలో [[కూరగాయలు]]",
+    "points": [
+     "ఆకుకూరలు, పప్పులు రోజూ",
+     "పండ్లు {{Juice}} కాదు, ముక్కలుగా",
+     "Sweets పండగకి మాత్రమే"
+    ],
+    "icons": [
+     "🥬",
+     "🥕",
+     "🫘",
+     "🍎"
+    ]
+   },
+   {
+    "icon": "🩺",
+    "title": "Test",
+    "subtitle_te": "ఏడాదికోసారి [[Sugar Test]]",
+    "points": [
+     "30 దాటితే తప్పక",
+     "{{Weight}}, నడుము కొలత చూసుకోండి",
+     "Doctor సలహా పాటించండి"
+    ],
+    "icons": [
+     "🩺",
+     "📋",
+     "📏"
+    ]
+   }
+  ],
+  "remember_te": "Sugar వచ్చాక కాదు…\n[[ముందే]] జాగ్రత్త!",
+  "remember_icons": [
+   "🛡️",
+   "🚶‍♀️",
+   "😊"
+  ],
+  "cta_question_te": "మీరు చివరిసారి\n{{Sugar Test}} ఎప్పుడు చేశారు?",
+  "dm_keyword": "SUGAR"
+ }
+}

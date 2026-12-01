@@ -1,0 +1,121 @@
+{
+ "theme": "brand",
+ "title_te": "సాయంత్రం ఏ చిరుతిండి మంచిది?",
+ "title_en": "Which evening snack is healthy?",
+ "say_answer_te": "పండ్లు, పల్లీలు మంచివి",
+ "answer_te": "శనగలు, పల్లీలు, పండ్లు",
+ "answer_en": "Chickpeas, peanuts and fruit",
+ "icons": [
+  "🫘",
+  "🥜",
+  "🍎"
+ ],
+ "tips": [
+  {
+   "te": "ఉడికించిన శనగలు తినండి",
+   "en": "Eat boiled chickpeas",
+   "icon": "🫘"
+  },
+  {
+   "te": "గుప్పెడు పల్లీలు చాలు",
+   "en": "A handful of peanuts is enough",
+   "icon": "🥜"
+  },
+  {
+   "te": "బజ్జీల బదులు పండు",
+   "en": "A fruit instead of bajji",
+   "icon": "🍎"
+  }
+ ],
+ "cta_te": "ఉచిత వెల్‌నెస్ డెమో కోసం సంప్రదించండి",
+ "cta_en": "Contact us for a free wellness demo",
+ "carousel": {
+  "question_te": "సాయంత్రం టీతో [[Snacks]]…\nబజ్జీలా? బిస్కెట్లా?",
+  "cover_icons": [
+   "☕",
+   "🍪",
+   "🥜",
+   "🍎"
+  ],
+  "answer_te": "{{Protein Snacks}} బెస్ట్!",
+  "why_te": "సాయంత్రం ఆకలికి [[Healthy]] Option కావాలి",
+  "why_detail_te": "నూనె Snacks తింటే Energy త్వరగా పడిపోతుంది. Protein, Fiber ఉంటే రాత్రి వరకు హాయిగా ఉంటుంది.",
+  "answer_icons": [
+   "🫘",
+   "🥜",
+   "😊"
+  ],
+  "steps": [
+   {
+    "icon": "🫘",
+    "title": "శనగలు",
+    "subtitle_te": "[[ఉడికించిన శనగలు]]",
+    "points": [
+     "ఉల్లి, టమాటా, నిమ్మరసం కలపండి",
+     "{{Protein}} + Fiber రెండూ",
+     "పిల్లలకి కూడా మంచిది"
+    ],
+    "icons": [
+     "🫘",
+     "🧅",
+     "🍅",
+     "🍋"
+    ]
+   },
+   {
+    "icon": "🥜",
+    "title": "పల్లీలు",
+    "subtitle_te": "[[గుప్పెడు]] పల్లీలు",
+    "points": [
+     "వేయించినవి, ఉప్పు తక్కువ",
+     "{{ఒక గుప్పెడు}} చాలు",
+     "బెల్లం పల్లీ చిక్కీ అప్పుడప్పుడు"
+    ],
+    "icons": [
+     "🥜",
+     "✋",
+     "🍯"
+    ]
+   },
+   {
+    "icon": "🍎",
+    "title": "పండ్లు",
+    "subtitle_te": "బజ్జీల బదులు [[పండు]]",
+    "points": [
+     "జామ, ఆపిల్, అరటి",
+     "{{Seasonal}} పండు బెస్ట్",
+     "కొంచెం ఉప్పు, కారం చల్లుకోవచ్చు"
+    ],
+    "icons": [
+     "🍎",
+     "🍌",
+     "🍐",
+     "🍊"
+    ]
+   },
+   {
+    "icon": "🌽",
+    "title": "ఇంకా",
+    "subtitle_te": "[[మొక్కజొన్న]], మరమరాలు",
+    "points": [
+     "ఉడికించిన మొక్కజొన్న",
+     "మరమరాల {{చాట్}}",
+     "Packet Chips వద్దు"
+    ],
+    "icons": [
+     "🌽",
+     "🥗",
+     "🥒"
+    ]
+   }
+  ],
+  "remember_te": "సాయంత్రం Snack చిన్నదే…\nకానీ [[ఎంపిక]] ముఖ్యం!",
+  "remember_icons": [
+   "🥜",
+   "🍎",
+   "😊"
+  ],
+  "cta_question_te": "మీ ఇంట్లో సాయంత్రం\nఏ {{Snack}} చేస్తారు?",
+  "dm_keyword": "SNACKS"
+ }
+}

@@ -1,0 +1,215 @@
+{
+ "logo_sha256": "0ebedbd4cb9820fe502dab7b8b4b03def574919c7978efabd194c6f7709e058c",
+ "post": {
+  "fontsTel400": true,
+  "fontsTel700": true,
+  "fontsPop": true,
+  "te": [
+   {
+    "text": "మహిళలకు ఎప్పుడూ అలసట ఎందుకు?",
+    "px": 56,
+    "weight": 700,
+    "width": 924.625
+   },
+   {
+    "text": "సమయానికి భోజనం చేయండి",
+    "px": 34,
+    "weight": 700,
+    "width": 416.578125
+   },
+   {
+    "text": "ఆకుకూరలు, ఖర్జూరం తినండి",
+    "px": 34,
+    "weight": 700,
+    "width": 410.453125
+   },
+   {
+    "text": "రోజూ మీకోసం అరగంట",
+    "px": 34,
+    "weight": 700,
+    "width": 328.890625
+   },
+   {
+    "text": "ఉచిత వెల్‌నెస్ డెమో కోసం సంప్రదించండి",
+    "px": 32,
+    "weight": 700,
+    "width": 540.578125
+   }
+  ],
+  "overflow": [],
+  "logo": {
+   "x": 427.125,
+   "y": 50,
+   "w": 225.75,
+   "h": 190
+  },
+  "contactText": "Wellness Coach Venkteswarlu.P\nCall / WhatsApp: +91 8008978350\np.venkateswarlu333@gmail.com"
+ },
+ "short": {
+  "fontsTel400": true,
+  "fontsTel700": true,
+  "fontsPop": true,
+  "te": [
+   {
+    "text": "చాలామంది నన్ను అడిగే ప్రశ్న",
+    "px": 28,
+    "weight": 700,
+    "width": 334.8125
+   },
+   {
+    "text": "మహిళలకు ఎప్పుడూ అలసట ఎందుకు?",
+    "px": 58,
+    "weight": 700,
+    "width": 957.640625
+   },
+   {
+    "text": "నా సమాధానం",
+    "px": 28,
+    "weight": 700,
+    "width": 170.75
+   },
+   {
+    "text": "తమని తాము మరచిపోతారు",
+    "px": 54,
+    "weight": 700,
+    "width": 644.28125
+   },
+   {
+    "text": "సమయానికి భోజనం చేయండి",
+    "px": 40,
+    "weight": 700,
+    "width": 490.09375
+   },
+   {
+    "text": "ఆకుకూరలు, ఖర్జూరం తినండి",
+    "px": 40,
+    "weight": 700,
+    "width": 482.890625
+   },
+   {
+    "text": "రోజూ మీకోసం అరగంట",
+    "px": 40,
+    "weight": 700,
+    "width": 386.921875
+   },
+   {
+    "text": "ఉచిత వెల్‌నెస్ డెమో కోసం సంప్రదించండి",
+    "px": 36,
+    "weight": 700,
+    "width": 608.15625
+   }
+  ],
+  "overflow": [],
+  "logo": {
+   "x": 391.46875,
+   "y": 80,
+   "w": 297.046875,
+   "h": 250
+  },
+  "contactText": "Wellness Coach Venkteswarlu.P\nCall / WhatsApp: +91 8008978350\np.venkateswarlu333@gmail.com"
+ },
+ "outro": {
+  "fontsTel400": true,
+  "fontsTel700": true,
+  "fontsPop": true,
+  "te": [
+   {
+    "text": "రోజూ ఆరోగ్య చిట్కాల కోసం సబ్‌స్క్రైబ్ చేయండి",
+    "px": 40,
+    "weight": 700,
+    "width": 789.09375
+   }
+  ],
+  "overflow": [],
+  "logo": {
+   "x": 290.46875,
+   "y": 530,
+   "w": 499.046875,
+   "h": 420
+  },
+  "contactText": "Wellness Coach Venkteswarlu.P +91 8008978350 p.venkateswarlu333@gmail.com"
+ },
+ "voice": {
+  "phrases": [
+   {
+    "stage": 0,
+    "phrase": "అమ్మకు ఎప్పుడూ అలసటేనా?",
+    "file": "voice/s0p0.m4a",
+    "seconds": 2.16
+   },
+   {
+    "stage": 1,
+    "phrase": "నా సలహా, తమని తాము మరచిపోతారు.",
+    "file": "voice/s1p0.m4a",
+    "seconds": 2.88
+   },
+   {
+    "stage": 2,
+    "phrase": "మొదటిది, సమయానికి భోజనం చేయండి.",
+    "file": "voice/s2p0.m4a",
+    "seconds": 2.76
+   },
+   {
+    "stage": 3,
+    "phrase": "రెండవది, ఆకుకూరలు బాగా తినండి.",
+    "file": "voice/s3p0.m4a",
+    "seconds": 2.86
+   },
+   {
+    "stage": 4,
+    "phrase": "మూడవది, రోజూ మీకోసం అరగంట.",
+    "file": "voice/s4p0.m4a",
+    "seconds": 2.98
+   },
+   {
+    "stage": 5,
+    "phrase": "ఉచిత వెల్నెస్ డెమో కోసం సంప్రదించండి.",
+    "file": "voice/s5p0.m4a",
+    "seconds": 4.0
+   },
+   {
+    "stage": 5,
+    "phrase": "వెల్నెస్ కోచ్ వెంకటేశ్వర్లు గారికి కాల్ చేయండి.",
+    "file": "voice/s5p1.m4a",
+    "seconds": 4.2
+   },
+   {
+    "stage": 6,
+    "phrase": "ఇది న్యూట్రిలింక్ బై న్యూట్రిగ్లో.",
+    "file": "voice/s6p0.m4a",
+    "seconds": 3.1
+   },
+   {
+    "stage": 6,
+    "phrase": "రోజూ ఆరోగ్య చిట్కాల కోసం,",
+    "file": "voice/s6p1.m4a",
+    "seconds": 2.56
+   },
+   {
+    "stage": 6,
+    "phrase": "మా ఛానెల్ని సబ్స్క్రైబ్ చేయండి.",
+    "file": "voice/s6p2.m4a",
+    "seconds": 3.9
+   }
+  ],
+  "stage_starts": [
+   0,
+   2.76,
+   6.24,
+   9.6,
+   13.059999999999999,
+   16.64,
+   25.68
+  ],
+  "stage_durations": [
+   2.76,
+   3.48,
+   3.36,
+   3.46,
+   3.58,
+   9.040000000000001,
+   11.0
+  ]
+ },
+ "music": "track2.m4a"
+}

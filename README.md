@@ -37,3 +37,11 @@ The logo (tools/brand/logo.svg), the names "NutriLink" / "By NutriiGlow", and th
 - publish/publish.py + .github/workflows/publish.yml post straight to Instagram (Graph API) and YouTube (Data API) at 07:00 / 19:00 IST,
   using posts/<date>/publish.json (captions, title, tags) written by the daily task. Results go to posts/<date>/published.json.
 - One-time setup and the 5 GitHub secrets: publish/SETUP.md. Platforms without secrets keep using Metricool.
+
+## Pre-made posts for 2026-12-02 … 2026-12-31 (made 2026-12-01, owner request)
+- Every day from 2026-12-02 to 2026-12-31 already has a finished, validated post in posts/<date>/
+  (content.json, carousel_1..8.jpg, short.mp4, publish.json; validate.py RESULT: PASS and CAROUSEL: PASS when made).
+- The daily task must NOT write a new topic or overwrite these folders. On those days it only checks the media,
+  then publishes that day's publish.json (GitHub Actions for platforms that are set up, otherwise Metricool).
+- 2026-12-02 … 2026-12-06 were already scheduled in Metricool on 2026-12-01: do not schedule them again.
+- Odd dates are nutrition topics, even dates are other wellness topics; from 2027-01-01 the daily task writes new posts again.

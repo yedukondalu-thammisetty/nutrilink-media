@@ -1,0 +1,215 @@
+{
+ "logo_sha256": "0ebedbd4cb9820fe502dab7b8b4b03def574919c7978efabd194c6f7709e058c",
+ "post": {
+  "fontsTel400": true,
+  "fontsTel700": true,
+  "fontsPop": true,
+  "te": [
+   {
+    "text": "పళ్ళు బలంగా ఉండాలంటే?",
+    "px": 56,
+    "weight": 700,
+    "width": 624.015625
+   },
+   {
+    "text": "రాత్రి కూడా పళ్ళు తోమండి",
+    "px": 34,
+    "weight": 700,
+    "width": 372.71875
+   },
+   {
+    "text": "తిన్నాక నోరు పుక్కిలించండి",
+    "px": 34,
+    "weight": 700,
+    "width": 381.921875
+   },
+   {
+    "text": "చాక్లెట్లు, తీపి తగ్గించండి",
+    "px": 34,
+    "weight": 700,
+    "width": 331
+   },
+   {
+    "text": "ఉచిత వెల్‌నెస్ డెమో కోసం సంప్రదించండి",
+    "px": 32,
+    "weight": 700,
+    "width": 540.578125
+   }
+  ],
+  "overflow": [],
+  "logo": {
+   "x": 427.125,
+   "y": 50,
+   "w": 225.75,
+   "h": 190
+  },
+  "contactText": "Wellness Coach Venkteswarlu.P\nCall / WhatsApp: +91 8008978350\np.venkateswarlu333@gmail.com"
+ },
+ "short": {
+  "fontsTel400": true,
+  "fontsTel700": true,
+  "fontsPop": true,
+  "te": [
+   {
+    "text": "చాలామంది నన్ను అడిగే ప్రశ్న",
+    "px": 28,
+    "weight": 700,
+    "width": 334.8125
+   },
+   {
+    "text": "పళ్ళు బలంగా ఉండాలంటే?",
+    "px": 58,
+    "weight": 700,
+    "width": 646.296875
+   },
+   {
+    "text": "నా సమాధానం",
+    "px": 28,
+    "weight": 700,
+    "width": 170.75
+   },
+   {
+    "text": "రోజుకు రెండుసార్లు తోమండి",
+    "px": 54,
+    "weight": 700,
+    "width": 613.875
+   },
+   {
+    "text": "రాత్రి కూడా పళ్ళు తోమండి",
+    "px": 40,
+    "weight": 700,
+    "width": 438.484375
+   },
+   {
+    "text": "తిన్నాక నోరు పుక్కిలించండి",
+    "px": 40,
+    "weight": 700,
+    "width": 449.328125
+   },
+   {
+    "text": "చాక్లెట్లు, తీపి తగ్గించండి",
+    "px": 40,
+    "weight": 700,
+    "width": 389.40625
+   },
+   {
+    "text": "ఉచిత వెల్‌నెస్ డెమో కోసం సంప్రదించండి",
+    "px": 36,
+    "weight": 700,
+    "width": 608.15625
+   }
+  ],
+  "overflow": [],
+  "logo": {
+   "x": 391.46875,
+   "y": 80,
+   "w": 297.046875,
+   "h": 250
+  },
+  "contactText": "Wellness Coach Venkteswarlu.P\nCall / WhatsApp: +91 8008978350\np.venkateswarlu333@gmail.com"
+ },
+ "outro": {
+  "fontsTel400": true,
+  "fontsTel700": true,
+  "fontsPop": true,
+  "te": [
+   {
+    "text": "రోజూ ఆరోగ్య చిట్కాల కోసం సబ్‌స్క్రైబ్ చేయండి",
+    "px": 40,
+    "weight": 700,
+    "width": 789.09375
+   }
+  ],
+  "overflow": [],
+  "logo": {
+   "x": 290.46875,
+   "y": 530,
+   "w": 499.046875,
+   "h": 420
+  },
+  "contactText": "Wellness Coach Venkteswarlu.P +91 8008978350 p.venkateswarlu333@gmail.com"
+ },
+ "voice": {
+  "phrases": [
+   {
+    "stage": 0,
+    "phrase": "రాత్రి పళ్ళు తోముతున్నారా?",
+    "file": "voice/s0p0.m4a",
+    "seconds": 2.29
+   },
+   {
+    "stage": 1,
+    "phrase": "నా సలహా, రోజుకు రెండుసార్లు తోమండి.",
+    "file": "voice/s1p0.m4a",
+    "seconds": 2.98
+   },
+   {
+    "stage": 2,
+    "phrase": "మొదటిది, రాత్రి కూడా పళ్ళు తోమండి.",
+    "file": "voice/s2p0.m4a",
+    "seconds": 2.89
+   },
+   {
+    "stage": 3,
+    "phrase": "రెండవది, తిన్నాక నోరు కడగండి.",
+    "file": "voice/s3p0.m4a",
+    "seconds": 2.62
+   },
+   {
+    "stage": 4,
+    "phrase": "మూడవది, తీపి తక్కువగా తినండి.",
+    "file": "voice/s4p0.m4a",
+    "seconds": 2.6
+   },
+   {
+    "stage": 5,
+    "phrase": "ఉచిత వెల్నెస్ డెమో కోసం సంప్రదించండి.",
+    "file": "voice/s5p0.m4a",
+    "seconds": 4.0
+   },
+   {
+    "stage": 5,
+    "phrase": "వెల్నెస్ కోచ్ వెంకటేశ్వర్లు గారికి కాల్ చేయండి.",
+    "file": "voice/s5p1.m4a",
+    "seconds": 4.2
+   },
+   {
+    "stage": 6,
+    "phrase": "ఇది న్యూట్రిలింక్ బై న్యూట్రిగ్లో.",
+    "file": "voice/s6p0.m4a",
+    "seconds": 3.1
+   },
+   {
+    "stage": 6,
+    "phrase": "రోజూ ఆరోగ్య చిట్కాల కోసం,",
+    "file": "voice/s6p1.m4a",
+    "seconds": 2.56
+   },
+   {
+    "stage": 6,
+    "phrase": "మా ఛానెల్ని సబ్స్క్రైబ్ చేయండి.",
+    "file": "voice/s6p2.m4a",
+    "seconds": 3.9
+   }
+  ],
+  "stage_starts": [
+   0,
+   2.9,
+   6.48,
+   9.98,
+   13.2,
+   16.4,
+   25.44
+  ],
+  "stage_durations": [
+   2.9,
+   3.58,
+   3.5,
+   3.2199999999999998,
+   3.1999999999999997,
+   9.040000000000001,
+   11.0
+  ]
+ },
+ "music": "track2.m4a"
+}

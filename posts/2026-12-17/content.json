@@ -1,0 +1,122 @@
+{
+ "theme": "brand",
+ "title_te": "పిల్లల బాక్సులో ఏం పెట్టాలి?",
+ "title_en": "What to pack in a kid's lunchbox?",
+ "answer_te": "రంగురంగుల ఆహారం",
+ "answer_en": "Colourful, balanced food",
+ "icons": [
+  "🎒",
+  "🍚",
+  "🍎"
+ ],
+ "tips": [
+  {
+   "te": "కూరగాయల పులావ్ పెట్టండి",
+   "en": "Pack vegetable pulao",
+   "icon": "🍚"
+  },
+  {
+   "te": "పెరుగన్నం కూడా మంచిదే",
+   "en": "Curd rice is great too",
+   "icon": "🥣",
+   "say_te": "పెరుగు అన్నం పెట్టండి"
+  },
+  {
+   "te": "ఒక పండు తప్పక పెట్టండి",
+   "en": "Always add one fruit",
+   "icon": "🍎",
+   "say_te": "ఒక పండు తప్పకుండా పెట్టండి"
+  }
+ ],
+ "cta_te": "ఉచిత వెల్‌నెస్ డెమో కోసం సంప్రదించండి",
+ "cta_en": "Contact us for a free wellness demo",
+ "carousel": {
+  "question_te": "పిల్లల [[Lunchbox]] లో\nరోజూ ఏం పెట్టాలి?",
+  "cover_icons": [
+   "🎒",
+   "🧒",
+   "🍎",
+   "🥕"
+  ],
+  "answer_te": "{{రంగురంగుల}} Balanced Box!",
+  "why_te": "[[Energy]], Focus కి మంచి ఆహారం కావాలి",
+  "why_detail_te": "Noodles, Chips పెడితే త్వరగా ఆకలి. Protein, కూరగాయలు ఉంటే స్కూల్ అంతా Active.",
+  "answer_icons": [
+   "🧒",
+   "📚",
+   "😊"
+  ],
+  "steps": [
+   {
+    "icon": "🍚",
+    "title": "Main",
+    "subtitle_te": "[[కూరగాయల]] అన్నం / రోటీ",
+    "points": [
+     "వెజ్ పులావ్, లెమన్ రైస్",
+     "పాలక్ చపాతీ {{Roll}}",
+     "ఇడ్లీ, పెసరట్టు కూడా"
+    ],
+    "icons": [
+     "🍚",
+     "🫓",
+     "🥕",
+     "🥦"
+    ]
+   },
+   {
+    "icon": "🫘",
+    "title": "Protein",
+    "subtitle_te": "[[Protein]] తప్పకుండా",
+    "points": [
+     "పప్పు, శనగలు, పనీర్",
+     "పెరుగన్నం {{Box}} కి బెస్ట్",
+     "ఉడికించిన శనగల Salad"
+    ],
+    "icons": [
+     "🫘",
+     "🧀",
+     "🥣"
+    ]
+   },
+   {
+    "icon": "🍎",
+    "title": "పండు",
+    "subtitle_te": "Snack Box లో [[ఒక పండు]]",
+    "points": [
+     "అరటి, జామ, ఆపిల్ ముక్కలు",
+     "Biscuits, Chips బదులు",
+     "{{Dry Fruits}} కొంచెం"
+    ],
+    "icons": [
+     "🍎",
+     "🍌",
+     "🍐",
+     "🥜"
+    ]
+   },
+   {
+    "icon": "💧",
+    "title": "నీళ్ళు",
+    "subtitle_te": "[[Water Bottle]] నిండుగా",
+    "points": [
+     "స్కూల్‌లో నీళ్ళు తాగమనండి",
+     "{{Juice}} Packets వద్దు",
+     "Box ని పిల్లలతో కలిసి Plan"
+    ],
+    "icons": [
+     "💧",
+     "🧒",
+     "🎒"
+    ]
+   }
+  ],
+  "remember_te": "పిల్లల Box లో…\n[[రంగులు]] ఎక్కువ, Junk తక్కువ!",
+  "remember_icons": [
+   "🎒",
+   "🌈",
+   "😊"
+  ],
+  "cta_question_te": "మీ పిల్లలకి ఇష్టమైన\n{{Lunchbox}} ఏది?",
+  "dm_keyword": "LUNCHBOX"
+ }
+}

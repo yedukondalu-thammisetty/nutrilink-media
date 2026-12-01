@@ -1,0 +1,120 @@
+{
+ "theme": "brand",
+ "title_te": "ప్యాకెట్ మీద ఏం చూడాలి?",
+ "title_en": "What to check on a food packet?",
+ "say_title_te": "కొనే ముందు ఏం చూడాలి?",
+ "say_answer_te": "చక్కెర ఎంతో చూడండి",
+ "answer_te": "చక్కెర, ఉప్పు, నూనె",
+ "answer_en": "Sugar, salt and fat",
+ "icons": [
+  "📦",
+  "🔍",
+  "🛒"
+ ],
+ "tips": [
+  {
+   "te": "పదార్థాల జాబితా చదవండి",
+   "en": "Read the ingredients list",
+   "icon": "📋"
+  },
+  {
+   "te": "చక్కెర ఎంత ఉందో చూడండి",
+   "en": "Check how much sugar it has",
+   "icon": "🍬"
+  },
+  {
+   "te": "ముందు రాసిన మాటలు నమ్మకండి",
+   "en": "Don't trust front-label claims",
+   "icon": "📦"
+  }
+ ],
+ "cta_te": "ఉచిత వెల్‌నెస్ డెమో కోసం సంప్రదించండి",
+ "cta_en": "Contact us for a free wellness demo",
+ "carousel": {
+  "question_te": "Supermarket లో [[Packet]] కొనేటప్పుడు\nఏం చూడాలి?",
+  "cover_icons": [
+   "🛒",
+   "📦",
+   "🔍",
+   "🤔"
+  ],
+  "answer_te": "{{Label}} చదవండి!",
+  "why_te": "[[Healthy]] అని రాసినవన్నీ Healthy కాదు",
+  "why_detail_te": "Front Side లో మాటలు Marketing. వెనక వైపు Ingredients, Nutrition Table లోనే నిజం.",
+  "answer_icons": [
+   "🔍",
+   "📋",
+   "😊"
+  ],
+  "steps": [
+   {
+    "icon": "📋",
+    "title": "Ingredients",
+    "subtitle_te": "[[మొదటి 3]] పదార్థాలు",
+    "points": [
+     "ఎక్కువ ఉన్నది మొదట రాస్తారు",
+     "Sugar, Maida {{మొదట}} ఉంటే వద్దు",
+     "చిన్న List అయితే మంచిది"
+    ],
+    "icons": [
+     "📋",
+     "🔍",
+     "✏️"
+    ]
+   },
+   {
+    "icon": "🍬",
+    "title": "Sugar",
+    "subtitle_te": "[[Sugar]] కి చాలా పేర్లు",
+    "points": [
+     "Glucose, Syrup, Maltose…",
+     "{{100g}} కి 5g లోపు మంచిది",
+     "Juice, Biscuits లో ఎక్కువ"
+    ],
+    "icons": [
+     "🍬",
+     "🧃",
+     "🍪"
+    ]
+   },
+   {
+    "icon": "🧂",
+    "title": "Salt",
+    "subtitle_te": "[[Sodium]] చూడండి",
+    "points": [
+     "Chips, Noodles లో ఎక్కువ",
+     "{{Sauce}}, Pickle Packets కూడా",
+     "తక్కువ ఉన్నది ఎంచుకోండి"
+    ],
+    "icons": [
+     "🧂",
+     "🍜",
+     "🍟"
+    ]
+   },
+   {
+    "icon": "📦",
+    "title": "Claims",
+    "subtitle_te": "[[Front Label]] నమ్మకండి",
+    "points": [
+     "Multigrain, Sugar Free, Natural",
+     "{{వెనక}} Table చూడండి",
+     "ఇంట్లో వంటే బెస్ట్"
+    ],
+    "icons": [
+     "📦",
+     "🏷️",
+     "🏠"
+    ]
+   }
+  ],
+  "remember_te": "Packet ముందు కాదు…\n[[వెనక వైపు]] చదవండి!",
+  "remember_icons": [
+   "🔍",
+   "📦",
+   "😊"
+  ],
+  "cta_question_te": "మీరు Packet కొనేటప్పుడు\n{{Label}} చూస్తారా?",
+  "dm_keyword": "LABEL"
+ }
+}

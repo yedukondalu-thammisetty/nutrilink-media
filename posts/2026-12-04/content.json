@@ -1,0 +1,122 @@
+{
+ "theme": "brand",
+ "title_te": "బరువు ఎందుకు తగ్గడం లేదు?",
+ "title_en": "Why is my weight not coming down?",
+ "answer_te": "చిన్న అలవాట్లే కారణం",
+ "answer_en": "Small daily habits are the reason",
+ "icons": [
+  "⚖️",
+  "🍽️",
+  "🚶‍♀️"
+ ],
+ "tips": [
+  {
+   "te": "రాత్రి త్వరగా తినండి",
+   "en": "Eat dinner early",
+   "icon": "🌙"
+  },
+  {
+   "te": "తీపి పానీయాలు మానండి",
+   "en": "Skip sugary drinks",
+   "icon": "🥤"
+  },
+  {
+   "te": "రోజూ అరగంట నడవండి",
+   "en": "Walk half an hour daily",
+   "icon": "🚶‍♀️"
+  }
+ ],
+ "cta_te": "ఉచిత వెల్‌నెస్ డెమో కోసం సంప్రదించండి",
+ "cta_en": "Contact us for a free wellness demo",
+ "carousel": {
+  "question_te": "[[Weight Loss]] కోసం ఎంత కష్టపడినా\nబరువు తగ్గడం లేదా?",
+  "cover_icons": [
+   "⚖️",
+   "🍽️",
+   "🚶‍♀️",
+   "🥗"
+  ],
+  "answer_te": "{{చిన్న అలవాట్లే}} కారణం!",
+  "why_te": "[[Consistency]] లేకపోతే Result రాదు",
+  "why_detail_te": "Crash Diets కన్నా రోజూ చేసే చిన్న మార్పులే నిలుస్తాయి. Thyroid లాంటి సమస్య అనుమానం ఉంటే Doctor ని కలవండి.",
+  "answer_icons": [
+   "📅",
+   "🐢",
+   "😊"
+  ],
+  "steps": [
+   {
+    "icon": "🌙",
+    "title": "Dinner",
+    "subtitle_te": "రాత్రి [[త్వరగా]] భోజనం",
+    "points": [
+     "పడుకునే {{2-3 గంటల}} ముందే తినండి",
+     "రాత్రి Light గా తినండి",
+     "Late Night Snacks మానండి"
+    ],
+    "icons": [
+     "🌙",
+     "🍽️",
+     "⏰",
+     "🥗"
+    ]
+   },
+   {
+    "icon": "🥤",
+    "title": "Drinks",
+    "subtitle_te": "[[తీపి పానీయాలు]] వద్దు",
+    "points": [
+     "Cool Drinks, Packet Juices మానండి",
+     "టీలో {{Sugar}} తగ్గించండి",
+     "దాహం వేస్తే మజ్జిగ, నీళ్ళు"
+    ],
+    "icons": [
+     "🥤",
+     "🧃",
+     "💧",
+     "🥛"
+    ]
+   },
+   {
+    "icon": "🍽️",
+    "title": "Plate",
+    "subtitle_te": "[[Portion]] మీద దృష్టి",
+    "points": [
+     "సగం Plate కూరగాయలు",
+     "నెమ్మదిగా నమిలి తినండి",
+     "ప్రతి భోజనంలో {{Protein}}"
+    ],
+    "icons": [
+     "🍽️",
+     "🥗",
+     "🫘",
+     "🥕"
+    ]
+   },
+   {
+    "icon": "🚶‍♀️",
+    "title": "Movement",
+    "subtitle_te": "రోజూ [[30 నిమిషాలు]]",
+    "points": [
+     "నడక, Yoga, Cycling ఏదైనా",
+     "Lift బదులు {{Stairs}}",
+     "వారానికి 5 రోజులు తప్పక"
+    ],
+    "icons": [
+     "🚶‍♀️",
+     "👟",
+     "🧘",
+     "🚴"
+    ]
+   }
+  ],
+  "remember_te": "Weight Loss పరుగు కాదు…\n[[Consistency]] ముఖ్యం!",
+  "remember_icons": [
+   "🐢",
+   "📅",
+   "😊"
+  ],
+  "cta_question_te": "మీ Weight Loss లో\nపెద్ద {{Challenge}} ఏది?",
+  "dm_keyword": "WEIGHT"
+ }
+}

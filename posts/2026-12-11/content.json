@@ -1,0 +1,118 @@
+{
+ "theme": "brand",
+ "title_te": "రోజూ ఎన్ని గింజలు తినాలి?",
+ "title_en": "How many nuts should we eat daily?",
+ "answer_te": "ఒక గుప్పెడు చాలు",
+ "answer_en": "One handful is enough",
+ "icons": [
+  "🥜",
+  "🌰",
+  "✋"
+ ],
+ "tips": [
+  {
+   "te": "బాదం రాత్రి నానబెట్టండి",
+   "en": "Soak almonds overnight",
+   "icon": "🌰"
+  },
+  {
+   "te": "పల్లీలు, నువ్వులు కూడా",
+   "en": "Peanuts and sesame count too",
+   "icon": "🥜"
+  },
+  {
+   "te": "ఉప్పు వేయించినవి వద్దు",
+   "en": "Skip salted, fried nuts",
+   "icon": "🧂",
+   "say_te": "ఉప్పు లేని గింజలు తినండి"
+  }
+ ],
+ "cta_te": "ఉచిత వెల్‌నెస్ డెమో కోసం సంప్రదించండి",
+ "cta_en": "Contact us for a free wellness demo",
+ "carousel": {
+  "question_te": "[[Nuts]] రోజూ తినొచ్చా?\nఎన్ని తినాలి?",
+  "cover_icons": [
+   "🥜",
+   "🌰",
+   "✋"
+  ],
+  "answer_te": "రోజూ {{ఒక గుప్పెడు}} చాలు!",
+  "why_te": "మంచి [[Fats]], Protein, Fiber",
+  "why_detail_te": "కొంచెం తింటేనే కడుపు నిండుతుంది. ఎక్కువ తింటే Calories కూడా ఎక్కువే.",
+  "answer_icons": [
+   "✋",
+   "🥜",
+   "😊"
+  ],
+  "steps": [
+   {
+    "icon": "🌰",
+    "title": "బాదం",
+    "subtitle_te": "రాత్రి [[నానబెట్టిన]] బాదం",
+    "points": [
+     "ఉదయం 4-5 బాదం",
+     "పొట్టు తీసి తినొచ్చు",
+     "{{పిల్లలకి}} కూడా మంచిది"
+    ],
+    "icons": [
+     "🌰",
+     "🥣",
+     "💧"
+    ]
+   },
+   {
+    "icon": "🥜",
+    "title": "పల్లీలు",
+    "subtitle_te": "[[పల్లీలు]] మన Superfood",
+    "points": [
+     "ఖర్చు తక్కువ, Protein ఎక్కువ",
+     "వేయించి {{పొట్టు}} తీసి తినండి",
+     "చట్నీ, ఉప్మాలో కలపండి"
+    ],
+    "icons": [
+     "🥜",
+     "🥣",
+     "✋"
+    ]
+   },
+   {
+    "icon": "🌾",
+    "title": "విత్తనాలు",
+    "subtitle_te": "[[నువ్వులు]], అవిసె గింజలు",
+    "points": [
+     "చలికాలంలో నువ్వుల ఉండలు",
+     "అవిసె పొడి {{ఒక స్పూన్}}",
+     "కూరల్లో, పెరుగులో చల్లండి"
+    ],
+    "icons": [
+     "🌾",
+     "🥄",
+     "🥣"
+    ]
+   },
+   {
+    "icon": "🧂",
+    "title": "జాగ్రత్త",
+    "subtitle_te": "[[ఉప్పు, Masala]] Nuts వద్దు",
+    "points": [
+     "Packet Salted Nuts తక్కువ",
+     "{{గుప్పెడు}} కన్నా ఎక్కువ వద్దు",
+     "Allergy ఉంటే తినకండి"
+    ],
+    "icons": [
+     "🧂",
+     "🚫",
+     "✋"
+    ]
+   }
+  ],
+  "remember_te": "గింజలు మంచివే…\nకానీ [[గుప్పెడు]] మాత్రమే!",
+  "remember_icons": [
+   "✋",
+   "🥜",
+   "😊"
+  ],
+  "cta_question_te": "మీకు ఇష్టమైన\n{{Nut}} ఏది?",
+  "dm_keyword": "NUTS"
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "theme": "brand",
+ "title_te": "మంచి అలవాటు ఎందుకు ఆగిపోతుంది?",
+ "title_en": "Why do good habits stop after a few days?",
+ "answer_te": "చిన్నగా మొదలుపెట్టండి",
+ "answer_en": "Start very small",
+ "icons": [
+  "📅",
+  "🐢",
+  "✅"
+ ],
+ "tips": [
+  {
+   "te": "రోజూ ఐదు నిమిషాలతో మొదలు",
+   "en": "Start with five minutes a day",
+   "icon": "⏱️"
+  },
+  {
+   "te": "రోజూ ఒకే సమయంలో చేయండి",
+   "en": "Do it at the same time daily",
+   "icon": "⏰",
+   "say_te": "రోజూ అదే టైంలో నడవండి"
+  },
+  {
+   "te": "రోజూ ఒక టిక్ పెట్టండి",
+   "en": "Tick it off every day",
+   "icon": "📅"
+  }
+ ],
+ "cta_te": "ఉచిత వెల్‌నెస్ డెమో కోసం సంప్రదించండి",
+ "cta_en": "Contact us for a free wellness demo",
+ "carousel": {
+  "question_te": "Walking, Diet మొదలుపెట్టి…\n[[వారానికే]] ఆపేస్తున్నారా?",
+  "cover_icons": [
+   "📅",
+   "🚶‍♀️",
+   "🥗",
+   "😩"
+  ],
+  "answer_te": "{{చిన్నగా}} మొదలుపెట్టండి!",
+  "why_te": "Motivation పోతుంది, [[Habit]] నిలుస్తుంది",
+  "why_detail_te": "ఒక్కసారే అన్నీ మార్చాలనుకుంటే కష్టం. చిన్న Step రోజూ చేస్తే అది అలవాటు అవుతుంది.",
+  "answer_icons": [
+   "🐢",
+   "✅",
+   "😊"
+  ],
+  "steps": [
+   {
+    "icon": "⏱️",
+    "title": "చిన్నగా",
+    "subtitle_te": "రోజూ [[5 నిమిషాలు]]",
+    "points": [
+     "5 నిమిషాల నడకతో మొదలు",
+     "{{Easy}} గా ఉంటేనే నిలుస్తుంది",
+     "తర్వాత మెల్లగా పెంచండి"
+    ],
+    "icons": [
+     "⏱️",
+     "🚶‍♀️",
+     "🐢"
+    ]
+   },
+   {
+    "icon": "⏰",
+    "title": "Time",
+    "subtitle_te": "[[ఒకే సమయం]] Fix",
+    "points": [
+     "ఉదయం టీ తర్వాత నడక",
+     "{{Alarm}} పెట్టుకోండి",
+     "పాత అలవాటుకి జత చేయండి"
+    ],
+    "icons": [
+     "⏰",
+     "☕",
+     "📱"
+    ]
+   },
+   {
+    "icon": "📅",
+    "title": "Track",
+    "subtitle_te": "[[Calendar]] లో Tick",
+    "points": [
+     "రోజూ ఒక Tick పెట్టండి",
+     "Chain {{తెగకుండా}} చూడండి",
+     "వారానికోసారి చూసుకోండి"
+    ],
+    "icons": [
+     "📅",
+     "✅",
+     "✏️"
+    ]
+   },
+   {
+    "icon": "🤝",
+    "title": "తోడు",
+    "subtitle_te": "[[తోడు]] ఉంటే Easy",
+    "points": [
+     "Family, Friend తో కలిసి",
+     "{{Coach}} సపోర్ట్ తీసుకోండి",
+     "మిస్ అయితే మరుసటి రోజు మళ్ళీ"
+    ],
+    "icons": [
+     "🤝",
+     "👫",
+     "😊"
+    ]
+   }
+  ],
+  "remember_te": "Perfect అక్కర్లేదు…\n[[రోజూ]] చేస్తే చాలు!",
+  "remember_icons": [
+   "✅",
+   "🐢",
+   "😊"
+  ],
+  "cta_question_te": "మీరు ఏ Habit ని\n{{మధ్యలో}} ఆపేశారు?",
+  "dm_keyword": "HABIT"
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "theme": "brand",
+ "title_te": "పిల్లలు ఫోన్ వదలడం లేదా?",
+ "title_en": "Kids glued to the phone?",
+ "answer_te": "బయట ఆటలు పెంచండి",
+ "answer_en": "Give them more outdoor play",
+ "icons": [
+  "🧒",
+  "📱",
+  "⚽"
+ ],
+ "tips": [
+  {
+   "te": "రోజూ గంట బయట ఆడించండి",
+   "en": "One hour of outdoor play daily",
+   "icon": "⚽"
+  },
+  {
+   "te": "భోజనం టైంలో ఫోన్ వద్దు",
+   "en": "No phones at mealtime",
+   "icon": "🍽️"
+  },
+  {
+   "te": "పెద్దవాళ్ళూ ఫోన్ తగ్గించాలి",
+   "en": "Parents should cut phone time too",
+   "icon": "🤝"
+  }
+ ],
+ "cta_te": "ఉచిత వెల్‌నెస్ డెమో కోసం సంప్రదించండి",
+ "cta_en": "Contact us for a free wellness demo",
+ "carousel": {
+  "question_te": "పిల్లలు [[Phone]] వదలడం లేదా?\nఏం చేయాలి?",
+  "cover_icons": [
+   "🧒",
+   "📱",
+   "⚽",
+   "🤔"
+  ],
+  "answer_te": "బయట {{ఆటలు}} పెంచండి!",
+  "why_te": "ఆటలతో [[Body]], Mind రెండూ Active",
+  "why_detail_te": "Screen ఎక్కువైతే నిద్ర, కళ్ళు, మూడ్ అన్నీ దెబ్బతింటాయి. తిట్టడం కన్నా వేరే Option ఇవ్వడం మంచిది.",
+  "answer_icons": [
+   "⚽",
+   "🧒",
+   "😊"
+  ],
+  "steps": [
+   {
+    "icon": "⚽",
+    "title": "ఆటలు",
+    "subtitle_te": "రోజూ [[1 గంట]] బయట ఆట",
+    "points": [
+     "సైకిల్, తాడాట, Cricket",
+     "పార్క్‌కి {{కలిసి}} వెళ్ళండి",
+     "ఆడితే రాత్రి నిద్ర బాగుంటుంది"
+    ],
+    "icons": [
+     "⚽",
+     "🚴",
+     "🏏",
+     "🌳"
+    ]
+   },
+   {
+    "icon": "🍽️",
+    "title": "Rules",
+    "subtitle_te": "[[భోజనం]] టైంలో No Phone",
+    "points": [
+     "Dining Table దగ్గర Phone వద్దు",
+     "పడుకునే {{గంట}} ముందు Screen Off",
+     "Weekend Screen Time Fix"
+    ],
+    "icons": [
+     "🍽️",
+     "📱",
+     "🌙"
+    ]
+   },
+   {
+    "icon": "🧩",
+    "title": "ఇంట్లో",
+    "subtitle_te": "[[ఇంటి ఆటలు]], పుస్తకాలు",
+    "points": [
+     "పజిల్స్, బొమ్మలు గీయడం",
+     "{{కథల}} పుస్తకాలు",
+     "వంటలో చిన్న సాయం"
+    ],
+    "icons": [
+     "🧩",
+     "🎨",
+     "📚"
+    ]
+   },
+   {
+    "icon": "🤝",
+    "title": "మనం",
+    "subtitle_te": "[[పెద్దవాళ్ళే]] Example",
+    "points": [
+     "మనం Phone తగ్గిస్తేనే వాళ్ళు",
+     "{{కలిసి}} ఆడండి, మాట్లాడండి",
+     "చిన్న గెలుపుకి మెచ్చుకోండి"
+    ],
+    "icons": [
+     "🤝",
+     "👫",
+     "❤️"
+    ]
+   }
+  ],
+  "remember_te": "పిల్లలకు Phone కాదు…\n[[మన సమయం]] కావాలి!",
+  "remember_icons": [
+   "🧒",
+   "❤️",
+   "😊"
+  ],
+  "cta_question_te": "మీ పిల్లలకు ఇష్టమైన\n{{ఆట}} ఏది?",
+  "dm_keyword": "KIDS"
+ }
+}

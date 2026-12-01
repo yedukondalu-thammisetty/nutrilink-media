@@ -1,0 +1,120 @@
+{
+ "theme": "brand",
+ "title_te": "రోజూ ఎండ తగలాలా?",
+ "title_en": "Do we need sunlight every day?",
+ "say_title_te": "చలికాలంలో ఎండ తగులుతోందా?",
+ "answer_te": "అవును, రోజూ కాసేపు",
+ "answer_en": "Yes, a little every day",
+ "icons": [
+  "☀️",
+  "🌞",
+  "🚶‍♀️"
+ ],
+ "tips": [
+  {
+   "te": "రోజూ పావుగంట ఎండలో",
+   "en": "Fifteen minutes of sun daily",
+   "icon": "☀️"
+  },
+  {
+   "te": "చేతులకు, కాళ్ళకు ఎండ తగలాలి",
+   "en": "Let the sun reach arms and legs",
+   "icon": "🙆",
+   "say_te": "చేతులకు ఎండ తగలాలి"
+  },
+  {
+   "te": "బాల్కనీలో టీ తాగండి",
+   "en": "Have your tea on the balcony",
+   "icon": "☕"
+  }
+ ],
+ "cta_te": "ఉచిత వెల్‌నెస్ డెమో కోసం సంప్రదించండి",
+ "cta_en": "Contact us for a free wellness demo",
+ "carousel": {
+  "question_te": "రోజంతా ఇంట్లో, Office లో…\n[[ఎండ]] తగలడం లేదా?",
+  "cover_icons": [
+   "☀️",
+   "🏢",
+   "🏠",
+   "🤔"
+  ],
+  "answer_te": "రోజూ {{15-20 నిమిషాలు}}!",
+  "why_te": "ఎండతో [[Vitamin D]], మంచి నిద్ర, మూడ్",
+  "why_detail_te": "ఎముకల బలానికి Vitamin D అవసరం. ఎక్కువ అలసట, ఎముకల నొప్పి ఉంటే Doctor ని అడగండి.",
+  "answer_icons": [
+   "☀️",
+   "🦴",
+   "😊"
+  ],
+  "steps": [
+   {
+    "icon": "☀️",
+    "title": "ఎండ",
+    "subtitle_te": "రోజూ [[15-20 నిమిషాలు]]",
+    "points": [
+     "ఉదయం లేదా సాయంత్రం ఎండ",
+     "చేతులు, కాళ్ళకు {{ఎండ}} తగలాలి",
+     "మరీ ఎక్కువసేపు వద్దు"
+    ],
+    "icons": [
+     "☀️",
+     "🌞",
+     "⏱️"
+    ]
+   },
+   {
+    "icon": "🚶‍♀️",
+    "title": "బయట",
+    "subtitle_te": "[[బయట]] నడక",
+    "points": [
+     "Terrace లేదా పార్క్‌లో",
+     "{{Phone}} లేకుండా నడవండి",
+     "చలికాలం ఎండ హాయిగా ఉంటుంది"
+    ],
+    "icons": [
+     "🚶‍♀️",
+     "🌳",
+     "☀️"
+    ]
+   },
+   {
+    "icon": "☕",
+    "title": "Habit",
+    "subtitle_te": "[[ఎండలో]] టీ టైం",
+    "points": [
+     "బాల్కనీలో టీ తాగండి",
+     "కిటికీ దగ్గర {{పని}}",
+     "పిల్లలతో బయట ఆటలు"
+    ],
+    "icons": [
+     "☕",
+     "🪟",
+     "🧒"
+    ]
+   },
+   {
+    "icon": "🥛",
+    "title": "ఆహారం",
+    "subtitle_te": "[[Calcium]] కూడా",
+    "points": [
+     "పాలు, పెరుగు, రాగి",
+     "{{నువ్వులు}}, ఆకుకూరలు",
+     "ఎముకలకు Double రక్షణ"
+    ],
+    "icons": [
+     "🥛",
+     "🌾",
+     "🥬"
+    ]
+   }
+  ],
+  "remember_te": "ఉచితంగా దొరికే ఆరోగ్యం…\n[[ఎండ]]!",
+  "remember_icons": [
+   "☀️",
+   "🦴",
+   "😊"
+  ],
+  "cta_question_te": "మీకు రోజూ\n{{ఎండ}} తగులుతుందా?",
+  "dm_keyword": "SUNLIGHT"
+ }
+}

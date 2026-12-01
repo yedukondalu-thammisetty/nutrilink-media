@@ -1,0 +1,120 @@
+{
+ "theme": "brand",
+ "title_te": "పండగ రోజుల్లో ఎలా తినాలి?",
+ "title_en": "How to eat smart during festivals?",
+ "say_title_te": "పండగ రోజు ఏం తినాలి?",
+ "answer_te": "ఆనందించండి, కొంచెంగా",
+ "answer_en": "Enjoy, in small portions",
+ "icons": [
+  "🎄",
+  "🍰",
+  "🎉"
+ ],
+ "tips": [
+  {
+   "te": "తీపి ఒక ముక్క చాలు",
+   "en": "One piece of sweet is enough",
+   "icon": "🍰",
+   "say_te": "తీపి కొంచెమే తినండి"
+  },
+  {
+   "te": "విందుకి ముందు పండు తినండి",
+   "en": "Eat a fruit before the feast",
+   "icon": "🍎"
+  },
+  {
+   "te": "మరుసటి రోజు నడక పెంచండి",
+   "en": "Walk more the next day",
+   "icon": "🚶‍♀️"
+  }
+ ],
+ "cta_te": "ఉచిత వెల్‌నెస్ డెమో కోసం సంప్రదించండి",
+ "cta_en": "Contact us for a free wellness demo",
+ "carousel": {
+  "question_te": "Christmas, New Year [[Parties]]…\nDiet ఏం చేయాలి?",
+  "cover_icons": [
+   "🎄",
+   "🍰",
+   "🎉",
+   "🍽️"
+  ],
+  "answer_te": "{{Enjoy}} చేయండి… కొంచెంగా!",
+  "why_te": "పండగ [[ఒక్క రోజే]], అలవాట్లు రోజూ",
+  "why_detail_te": "పండగ రోజు Guilt తో తినక్కర్లేదు. కొంచెం జాగ్రత్తగా ఉంటే ఆనందం, ఆరోగ్యం రెండూ.",
+  "answer_icons": [
+   "🎉",
+   "🥗",
+   "😊"
+  ],
+  "steps": [
+   {
+    "icon": "🍰",
+    "title": "Sweets",
+    "subtitle_te": "[[ఒక ముక్క]] చాలు",
+    "points": [
+     "అన్నీ కొంచెం కొంచెం రుచి చూడండి",
+     "{{నెమ్మదిగా}} ఆస్వాదించండి",
+     "రెండోసారి వద్దు"
+    ],
+    "icons": [
+     "🍰",
+     "🍪",
+     "🍩"
+    ]
+   },
+   {
+    "icon": "🍎",
+    "title": "ముందే",
+    "subtitle_te": "విందుకి ముందు [[పండు]]",
+    "points": [
+     "ఆకలితో Party కి వెళ్ళకండి",
+     "ఒక పండు లేదా {{మజ్జిగ}}",
+     "Salad తో మొదలుపెట్టండి"
+    ],
+    "icons": [
+     "🍎",
+     "🥛",
+     "🥗"
+    ]
+   },
+   {
+    "icon": "💧",
+    "title": "Drinks",
+    "subtitle_te": "[[Cool Drinks]] బదులు నీళ్ళు",
+    "points": [
+     "నిమ్మరసం, కొబ్బరి నీళ్ళు",
+     "{{Sugar}} Drinks తక్కువ",
+     "నీళ్ళు బాగా తాగండి"
+    ],
+    "icons": [
+     "💧",
+     "🍋",
+     "🥥"
+    ]
+   },
+   {
+    "icon": "🚶‍♀️",
+    "title": "తర్వాత",
+    "subtitle_te": "మరుసటి రోజు [[Walk]] పెంచండి",
+    "points": [
+     "Light Breakfast, ఎక్కువ నడక",
+     "{{Routine}} కి వెంటనే తిరిగి",
+     "ఒక్క రోజుతో ఏమీ కాదు"
+    ],
+    "icons": [
+     "🚶‍♀️",
+     "👟",
+     "🌞"
+    ]
+   }
+  ],
+  "remember_te": "పండగని ఆనందించండి…\n[[కొంచెం జాగ్రత్తగా]]!",
+  "remember_icons": [
+   "🎄",
+   "🎉",
+   "😊"
+  ],
+  "cta_question_te": "ఈ పండగకి మీ ఇంట్లో\n{{Special}} వంట ఏది?",
+  "dm_keyword": "FESTIVAL"
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "theme": "brand",
+ "title_te": "జిమ్ లేకుండా వ్యాయామం ఎలా?",
+ "title_en": "How to exercise without a gym?",
+ "say_title_te": "ఇంట్లోనే వ్యాయామం ఎలా చేయాలి?",
+ "answer_te": "ఇంట్లోనే చేయొచ్చు",
+ "answer_en": "You can do it at home",
+ "icons": [
+  "🏠",
+  "🧘",
+  "🤸"
+ ],
+ "tips": [
+  {
+   "te": "రోజూ గుంజీలు తీయండి",
+   "en": "Do squats every day",
+   "icon": "🤸"
+  },
+  {
+   "te": "మెట్లు ఎక్కి దిగండి",
+   "en": "Climb up and down the stairs",
+   "icon": "🪜",
+   "say_te": "రోజూ మెట్లు ఎక్కండి"
+  },
+  {
+   "te": "పది నిమిషాలు యోగా చేయండి",
+   "en": "Do ten minutes of yoga",
+   "icon": "🧘"
+  }
+ ],
+ "cta_te": "ఉచిత వెల్‌నెస్ డెమో కోసం సంప్రదించండి",
+ "cta_en": "Contact us for a free wellness demo",
+ "carousel": {
+  "question_te": "[[Gym]] కి వెళ్ళే టైం లేదా?\nఇంట్లోనే Exercise ఎలా?",
+  "cover_icons": [
+   "🏠",
+   "🧘",
+   "🤸",
+   "⏱️"
+  ],
+  "answer_te": "ఇంట్లోనే {{20 నిమిషాలు}} చాలు!",
+  "why_te": "[[Equipment]] అక్కర్లేదు, Consistency చాలు",
+  "why_detail_te": "మన శరీర బరువుతోనే బలం పెరుగుతుంది. కొత్తగా మొదలుపెడితే మెల్లగా, నొప్పి ఉంటే Doctor ని అడగండి.",
+  "answer_icons": [
+   "🏠",
+   "💪",
+   "😊"
+  ],
+  "steps": [
+   {
+    "icon": "🤸",
+    "title": "గుంజీలు",
+    "subtitle_te": "[[Squats]] / గుంజీలు",
+    "points": [
+     "రోజూ 10-20 సార్లు",
+     "కుర్చీ పట్టుకుని {{మెల్లగా}}",
+     "కాళ్ళు, నడుము బలం"
+    ],
+    "icons": [
+     "🤸",
+     "🪑",
+     "🦵"
+    ]
+   },
+   {
+    "icon": "🪜",
+    "title": "మెట్లు",
+    "subtitle_te": "[[మెట్లు]] ఎక్కి దిగండి",
+    "points": [
+     "5-10 నిమిషాలు",
+     "Lift బదులు {{Stairs}}",
+     "గుండెకు మంచి వ్యాయామం"
+    ],
+    "icons": [
+     "🪜",
+     "👟",
+     "❤️"
+    ]
+   },
+   {
+    "icon": "🧘",
+    "title": "Yoga",
+    "subtitle_te": "[[సూర్య నమస్కారాలు]]",
+    "points": [
+     "రోజూ 5-10 రౌండ్లు",
+     "{{శ్వాస}} మీద దృష్టి",
+     "శరీరం Flexible అవుతుంది"
+    ],
+    "icons": [
+     "🧘",
+     "🌞",
+     "💪"
+    ]
+   },
+   {
+    "icon": "💪",
+    "title": "Strength",
+    "subtitle_te": "గోడకి [[Push-ups]]",
+    "points": [
+     "గోడకి ఆనుకుని 10 సార్లు",
+     "{{చేతులు}}, భుజాలు బలం",
+     "మహిళలకి కూడా Easy"
+    ],
+    "icons": [
+     "💪",
+     "🧱",
+     "🙌"
+    ]
+   }
+  ],
+  "remember_te": "Gym లేకపోయినా పర్వాలేదు…\n[[రోజూ కదలడం]] ముఖ్యం!",
+  "remember_icons": [
+   "🏠",
+   "💪",
+   "😊"
+  ],
+  "cta_question_te": "మీరు ఇంట్లో ఏ\n{{Exercise}} చేస్తారు?",
+  "dm_keyword": "FITNESS"
+ }
+}

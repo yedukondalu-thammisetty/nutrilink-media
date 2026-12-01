@@ -1,0 +1,215 @@
+{
+ "logo_sha256": "0ebedbd4cb9820fe502dab7b8b4b03def574919c7978efabd194c6f7709e058c",
+ "post": {
+  "fontsTel400": true,
+  "fontsTel700": true,
+  "fontsPop": true,
+  "te": [
+   {
+    "text": "సాయంత్రం ఏ చిరుతిండి మంచిది?",
+    "px": 56,
+    "weight": 700,
+    "width": 777.34375
+   },
+   {
+    "text": "ఉడికించిన శనగలు తినండి",
+    "px": 34,
+    "weight": 700,
+    "width": 379.375
+   },
+   {
+    "text": "గుప్పెడు పల్లీలు చాలు",
+    "px": 34,
+    "weight": 700,
+    "width": 301.859375
+   },
+   {
+    "text": "బజ్జీల బదులు పండు",
+    "px": 34,
+    "weight": 700,
+    "width": 287.890625
+   },
+   {
+    "text": "ఉచిత వెల్‌నెస్ డెమో కోసం సంప్రదించండి",
+    "px": 32,
+    "weight": 700,
+    "width": 540.578125
+   }
+  ],
+  "overflow": [],
+  "logo": {
+   "x": 427.125,
+   "y": 50,
+   "w": 225.75,
+   "h": 190
+  },
+  "contactText": "Wellness Coach Venkteswarlu.P\nCall / WhatsApp: +91 8008978350\np.venkateswarlu333@gmail.com"
+ },
+ "short": {
+  "fontsTel400": true,
+  "fontsTel700": true,
+  "fontsPop": true,
+  "te": [
+   {
+    "text": "చాలామంది నన్ను అడిగే ప్రశ్న",
+    "px": 28,
+    "weight": 700,
+    "width": 334.8125
+   },
+   {
+    "text": "సాయంత్రం ఏ చిరుతిండి మంచిది?",
+    "px": 58,
+    "weight": 700,
+    "width": 805.109375
+   },
+   {
+    "text": "నా సమాధానం",
+    "px": 28,
+    "weight": 700,
+    "width": 170.75
+   },
+   {
+    "text": "శనగలు, పల్లీలు, పండ్లు",
+    "px": 54,
+    "weight": 700,
+    "width": 509.875
+   },
+   {
+    "text": "ఉడికించిన శనగలు తినండి",
+    "px": 40,
+    "weight": 700,
+    "width": 446.328125
+   },
+   {
+    "text": "గుప్పెడు పల్లీలు చాలు",
+    "px": 40,
+    "weight": 700,
+    "width": 355.125
+   },
+   {
+    "text": "బజ్జీల బదులు పండు",
+    "px": 40,
+    "weight": 700,
+    "width": 338.6875
+   },
+   {
+    "text": "ఉచిత వెల్‌నెస్ డెమో కోసం సంప్రదించండి",
+    "px": 36,
+    "weight": 700,
+    "width": 608.15625
+   }
+  ],
+  "overflow": [],
+  "logo": {
+   "x": 391.46875,
+   "y": 80,
+   "w": 297.046875,
+   "h": 250
+  },
+  "contactText": "Wellness Coach Venkteswarlu.P\nCall / WhatsApp: +91 8008978350\np.venkateswarlu333@gmail.com"
+ },
+ "outro": {
+  "fontsTel400": true,
+  "fontsTel700": true,
+  "fontsPop": true,
+  "te": [
+   {
+    "text": "రోజూ ఆరోగ్య చిట్కాల కోసం సబ్‌స్క్రైబ్ చేయండి",
+    "px": 40,
+    "weight": 700,
+    "width": 789.09375
+   }
+  ],
+  "overflow": [],
+  "logo": {
+   "x": 290.46875,
+   "y": 530,
+   "w": 499.046875,
+   "h": 420
+  },
+  "contactText": "Wellness Coach Venkteswarlu.P +91 8008978350 p.venkateswarlu333@gmail.com"
+ },
+ "voice": {
+  "phrases": [
+   {
+    "stage": 0,
+    "phrase": "సాయంత్రం ఏ చిరుతిండి మంచిది?",
+    "file": "voice/s0p0.m4a",
+    "seconds": 2.64
+   },
+   {
+    "stage": 1,
+    "phrase": "నా సలహా, పండ్లు, పల్లీలు మంచివి.",
+    "file": "voice/s1p0.m4a",
+    "seconds": 2.75
+   },
+   {
+    "stage": 2,
+    "phrase": "మొదటిది, ఉడికించిన శనగలు తినండి.",
+    "file": "voice/s2p0.m4a",
+    "seconds": 2.59
+   },
+   {
+    "stage": 3,
+    "phrase": "రెండవది, గుప్పెడు పల్లీలు చాలు.",
+    "file": "voice/s3p0.m4a",
+    "seconds": 2.91
+   },
+   {
+    "stage": 4,
+    "phrase": "మూడవది, బజ్జీల బదులు పండు.",
+    "file": "voice/s4p0.m4a",
+    "seconds": 2.79
+   },
+   {
+    "stage": 5,
+    "phrase": "ఉచిత వెల్నెస్ డెమో కోసం సంప్రదించండి.",
+    "file": "voice/s5p0.m4a",
+    "seconds": 4.0
+   },
+   {
+    "stage": 5,
+    "phrase": "వెల్నెస్ కోచ్ వెంకటేశ్వర్లు గారికి కాల్ చేయండి.",
+    "file": "voice/s5p1.m4a",
+    "seconds": 4.2
+   },
+   {
+    "stage": 6,
+    "phrase": "ఇది న్యూట్రిలింక్ బై న్యూట్రిగ్లో.",
+    "file": "voice/s6p0.m4a",
+    "seconds": 3.1
+   },
+   {
+    "stage": 6,
+    "phrase": "రోజూ ఆరోగ్య చిట్కాల కోసం,",
+    "file": "voice/s6p1.m4a",
+    "seconds": 2.56
+   },
+   {
+    "stage": 6,
+    "phrase": "మా ఛానెల్ని సబ్స్క్రైబ్ చేయండి.",
+    "file": "voice/s6p2.m4a",
+    "seconds": 3.9
+   }
+  ],
+  "stage_starts": [
+   0,
+   3.2399999999999998,
+   6.6,
+   9.799999999999999,
+   13.32,
+   16.72,
+   25.76
+  ],
+  "stage_durations": [
+   3.2399999999999998,
+   3.36,
+   3.1999999999999997,
+   3.52,
+   3.4,
+   9.040000000000001,
+   11.0
+  ]
+ },
+ "music": "track1.m4a"
+}

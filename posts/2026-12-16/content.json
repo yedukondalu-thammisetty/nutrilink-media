@@ -1,0 +1,122 @@
+{
+ "theme": "brand",
+ "title_te": "మహిళలకు ఎప్పుడూ అలసట ఎందుకు?",
+ "title_en": "Why do women feel tired all the time?",
+ "say_title_te": "అమ్మకు ఎప్పుడూ అలసటేనా?",
+ "answer_te": "తమని తాము మరచిపోతారు",
+ "answer_en": "They forget to care for themselves",
+ "icons": [
+  "👩",
+  "😴",
+  "⚡"
+ ],
+ "tips": [
+  {
+   "te": "సమయానికి భోజనం చేయండి",
+   "en": "Eat your meals on time",
+   "icon": "🍽️"
+  },
+  {
+   "te": "ఆకుకూరలు, ఖర్జూరం తినండి",
+   "en": "Eat greens and dates for iron",
+   "icon": "🥬",
+   "say_te": "ఆకుకూరలు బాగా తినండి"
+  },
+  {
+   "te": "రోజూ మీకోసం అరగంట",
+   "en": "Half an hour for yourself daily",
+   "icon": "🧘‍♀️"
+  }
+ ],
+ "cta_te": "ఉచిత వెల్‌నెస్ డెమో కోసం సంప్రదించండి",
+ "cta_en": "Contact us for a free wellness demo",
+ "carousel": {
+  "question_te": "ఇంటి పని, Office పని…\n[[మహిళలకు]] ఎప్పుడూ అలసటే?",
+  "cover_icons": [
+   "👩",
+   "😴",
+   "🏠",
+   "💼"
+  ],
+  "answer_te": "మీ {{ఆరోగ్యం}} కూడా ముఖ్యం!",
+  "why_te": "అందరినీ చూసుకుంటూ [[మనల్ని]] మరచిపోతాం",
+  "why_detail_te": "భోజనం Skip, నిద్ర తక్కువ, Iron తక్కువ — ఇవే అలసటకు సాధారణ కారణాలు. అలసట ఎక్కువైతే Doctor దగ్గర Test చేయించుకోండి.",
+  "answer_icons": [
+   "👩",
+   "💪",
+   "😊"
+  ],
+  "steps": [
+   {
+    "icon": "🍽️",
+    "title": "భోజనం",
+    "subtitle_te": "[[సమయానికి]] భోజనం",
+    "points": [
+     "పిల్లల తర్వాత మిగిలింది కాదు",
+     "{{Breakfast}} అస్సలు మానకండి",
+     "మీ Plate లో Protein"
+    ],
+    "icons": [
+     "🍽️",
+     "🍛",
+     "🫘"
+    ]
+   },
+   {
+    "icon": "🥬",
+    "title": "Iron",
+    "subtitle_te": "[[Iron]] ఉన్న ఆహారం",
+    "points": [
+     "ఆకుకూరలు, బెల్లం, ఖర్జూరం",
+     "{{నిమ్మ}}, జామతో కలిపి",
+     "భోజనంతో టీ వద్దు"
+    ],
+    "icons": [
+     "🥬",
+     "🍋",
+     "🫘",
+     "🍯"
+    ]
+   },
+   {
+    "icon": "🧘‍♀️",
+    "title": "Me Time",
+    "subtitle_te": "రోజూ [[30 నిమిషాలు]] మీకోసం",
+    "points": [
+     "నడక, Yoga, ఇష్టమైన పాట",
+     "{{ప్రశాంతంగా}} కాసేపు",
+     "Guilt అక్కర్లేదు"
+    ],
+    "icons": [
+     "🧘‍♀️",
+     "🚶‍♀️",
+     "🎵"
+    ]
+   },
+   {
+    "icon": "😴",
+    "title": "నిద్ర",
+    "subtitle_te": "[[7 గంటల]] నిద్ర",
+    "points": [
+     "రాత్రి పనులు పంచుకోండి",
+     "{{Family}} సాయం అడగండి",
+     "నిద్ర Luxury కాదు, అవసరం"
+    ],
+    "icons": [
+     "😴",
+     "🛌",
+     "🌙",
+     "🤝"
+    ]
+   }
+  ],
+  "remember_te": "మీరు బాగుంటేనే…\n[[కుటుంబం]] బాగుంటుంది!",
+  "remember_icons": [
+   "👩",
+   "❤️",
+   "😊"
+  ],
+  "cta_question_te": "మీ కోసం రోజూ\n{{ఎంత సమయం}} ఇస్తారు?",
+  "dm_keyword": "WOMEN"
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "theme": "brand",
+ "title_te": "రోజుకు ఎంత ఉప్పు తినాలి?",
+ "title_en": "How much salt per day is okay?",
+ "say_title_te": "రోజూ ఉప్పు ఎంత వాడాలి?",
+ "say_answer_te": "ఉప్పు తక్కువగా తినండి",
+ "answer_te": "ఒక చెంచా లోపే",
+ "answer_en": "Less than one teaspoon",
+ "icons": [
+  "🧂",
+  "🥄",
+  "🍲"
+ ],
+ "tips": [
+  {
+   "te": "పచ్చళ్ళు కొంచెమే తినండి",
+   "en": "Eat pickles sparingly",
+   "icon": "🍋"
+  },
+  {
+   "te": "అన్నంలో పైన ఉప్పు వద్దు",
+   "en": "No extra salt on your rice",
+   "icon": "🧂"
+  },
+  {
+   "te": "అప్పడాలు, వడియాలు తగ్గించండి",
+   "en": "Cut down papads and vadiyalu",
+   "icon": "🍘",
+   "say_te": "అప్పడాలు తగ్గించండి"
+  }
+ ],
+ "cta_te": "ఉచిత వెల్‌నెస్ డెమో కోసం సంప్రదించండి",
+ "cta_en": "Contact us for a free wellness demo",
+ "carousel": {
+  "question_te": "రోజుకు [[ఉప్పు]] ఎంత తినాలి?\nపచ్చళ్ళు, అప్పడాలు…",
+  "cover_icons": [
+   "🧂",
+   "🥄",
+   "🍋",
+   "🍘"
+  ],
+  "answer_te": "{{ఒక చెంచా}} లోపే!",
+  "why_te": "[[Hidden Salt]] తెలియకుండానే ఎక్కువ",
+  "why_detail_te": "పచ్చళ్ళు, Packet Foods, Chips లో ఉప్పు చాలా ఎక్కువ. BP ఉంటే Doctor చెప్పినట్టే పాటించండి.",
+  "answer_icons": [
+   "🧂",
+   "🥄",
+   "😊"
+  ],
+  "steps": [
+   {
+    "icon": "🍋",
+    "title": "పచ్చళ్ళు",
+    "subtitle_te": "[[పచ్చడి]] ఒక్క ముద్దకే",
+    "points": [
+     "రోజూ కాకుండా అప్పుడప్పుడు",
+     "{{ఒక స్పూన్}} కన్నా తక్కువ",
+     "ఇంటి పచ్చడిలో ఉప్పు తక్కువ"
+    ],
+    "icons": [
+     "🍋",
+     "🥭",
+     "🌶️"
+    ]
+   },
+   {
+    "icon": "🧂",
+    "title": "పైన ఉప్పు",
+    "subtitle_te": "పైన [[అదనపు ఉప్పు]] వద్దు",
+    "points": [
+     "Table మీద ఉప్పు డబ్బా వద్దు",
+     "పెరుగు, Salad లో {{ఉప్పు}} తక్కువ",
+     "నిమ్మరసంతో రుచి"
+    ],
+    "icons": [
+     "🧂",
+     "🥗",
+     "🍋"
+    ]
+   },
+   {
+    "icon": "🍘",
+    "title": "Packet Foods",
+    "subtitle_te": "[[Packet Snacks]] తక్కువ",
+    "points": [
+     "Chips, Namkeen, Instant Noodles",
+     "{{Label}} మీద Sodium చూడండి",
+     "ఇంట్లో చేసిన Snacks బెస్ట్"
+    ],
+    "icons": [
+     "🍘",
+     "🍟",
+     "🍜",
+     "📦"
+    ]
+   },
+   {
+    "icon": "🌿",
+    "title": "రుచి",
+    "subtitle_te": "[[మసాలాలతో]] రుచి",
+    "points": [
+     "అల్లం, వెల్లుల్లి, జీలకర్ర",
+     "{{కరివేపాకు}}, కొత్తిమీర",
+     "ఉప్పు నెమ్మదిగా తగ్గించండి"
+    ],
+    "icons": [
+     "🌿",
+     "🧄",
+     "🧅",
+     "🌶️"
+    ]
+   }
+  ],
+  "remember_te": "ఉప్పు రుచికి మాత్రమే…\n[[తక్కువే]] మంచిది!",
+  "remember_icons": [
+   "🧂",
+   "❤️",
+   "😊"
+  ],
+  "cta_question_te": "మీ ఇంట్లో రోజూ\n{{పచ్చడి}} ఉంటుందా?",
+  "dm_keyword": "SALT"
+ }
+}
