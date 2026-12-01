@@ -1,0 +1,125 @@
+{
+ "theme": "brand",
+ "title_te": "ఉదయం టిఫిన్ ఏది మంచిది?",
+ "title_en": "Which breakfast is best in the morning?",
+ "answer_te": "పెసరట్టు, ఇడ్లీ మంచివి",
+ "answer_en": "Pesarattu and idli are good choices",
+ "icons": [
+  "🫓",
+  "🍲",
+  "🥛"
+ ],
+ "tips": [
+  {
+   "te": "పెసరట్టుకు పల్లీ చట్నీ",
+   "en": "Pesarattu with peanut chutney",
+   "icon": "🫓",
+   "say_te": "పెసలతో దోశ వేసుకోండి"
+  },
+  {
+   "te": "ఇడ్లీతో సాంబార్ తినండి",
+   "en": "Eat idli with sambar",
+   "icon": "🍲"
+  },
+  {
+   "te": "ఉప్మాలో కూరగాయలు వేయండి",
+   "en": "Add vegetables to upma",
+   "icon": "🥕"
+  }
+ ],
+ "cta_te": "ఉచిత వెల్‌నెస్ డెమో కోసం సంప్రదించండి",
+ "cta_en": "Contact us for a free wellness demo",
+ "carousel": {
+  "question_te": "ఉదయం [[Breakfast]] ఏది మంచిది?\nఇడ్లీ, ఉప్మా, పెసరట్టు…",
+  "cover_icons": [
+   "🫓",
+   "🍲",
+   "🥣",
+   "🥛"
+  ],
+  "answer_te": "{{Protein}} ఉన్న టిఫిన్!",
+  "why_te": "కడుపు నిండుగా, [[Energy]] స్థిరంగా",
+  "why_detail_te": "Protein, Fiber ఉంటే మధ్యాహ్నం వరకు ఆకలి తక్కువ. Cravings కూడా తగ్గుతాయి.",
+  "answer_icons": [
+   "🫘",
+   "🥜",
+   "😊"
+  ],
+  "steps": [
+   {
+    "icon": "🫓",
+    "title": "పెసరట్టు",
+    "subtitle_te": "పెసలతో [[Protein]] Breakfast",
+    "points": [
+     "పెసలు రాత్రి నానబెట్టండి",
+     "ఉల్లి, {{పచ్చిమిర్చి}} కలపండి",
+     "పల్లీ చట్నీతో తినండి"
+    ],
+    "icons": [
+     "🫓",
+     "🫘",
+     "🧅",
+     "🌶️",
+     "🥜"
+    ]
+   },
+   {
+    "icon": "🍲",
+    "title": "ఇడ్లీ",
+    "subtitle_te": "ఇడ్లీతో [[సాంబార్]]",
+    "points": [
+     "సాంబార్‌లో కూరగాయలు ఎక్కువ",
+     "ఇడ్లీలు {{2-3}} చాలు",
+     "కొబ్బరి చట్నీ కొంచెం చాలు"
+    ],
+    "icons": [
+     "🍲",
+     "🥕",
+     "🍅",
+     "🧅"
+    ]
+   },
+   {
+    "icon": "🥣",
+    "title": "ఉప్మా",
+    "subtitle_te": "ఉప్మాలో [[కూరగాయలు]]",
+    "points": [
+     "క్యారెట్, బీన్స్, బఠానీ వేయండి",
+     "రవ్వ బదులు {{Millet}} రవ్వ",
+     "పల్లీలు కొంచెం కలపండి"
+    ],
+    "icons": [
+     "🥣",
+     "🥕",
+     "🥦",
+     "🥜"
+    ]
+   },
+   {
+    "icon": "🥛",
+    "title": "Add-ons",
+    "subtitle_te": "పక్కన [[పండు లేదా పాలు]]",
+    "points": [
+     "ఒక Seasonal పండు చాలు",
+     "{{Sugar}} టీ తగ్గించండి",
+     "Breakfast అస్సలు మానకండి"
+    ],
+    "icons": [
+     "🥛",
+     "🍌",
+     "🍊",
+     "🍎"
+    ]
+   }
+  ],
+  "remember_te": "టిఫిన్ రుచిగా ఉంటే సరిపోదు…\n[[Protein + కూరగాయలు]] ఉండాలి!",
+  "remember_icons": [
+   "🫘",
+   "🥕",
+   "😊"
+  ],
+  "cta_question_te": "మీ ఇంట్లో రోజూ\nఏ {{Breakfast}} చేస్తారు?",
+  "dm_keyword": "BREAKFAST"
+ },
+ "say_title_te": "ఇడ్లీ మంచిదా, ఉప్మా మంచిదా?"
+}
